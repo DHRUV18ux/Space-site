@@ -1,0 +1,64 @@
+body{
+    padding:0;
+    margin:0;
+    
+      color: #82a5ca;
+      font-family: "Bitcount Grid Single", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400; /* or any number between 100–900 */
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+.container{
+     display: flex;
+        align-items: center;
+     justify-content: center;
+     flex-direction: column;
+       background-image: url("https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHBpY3F5MTg2ZDEwNzg4d3NrbGx4emxnamUzMjdta285ZDJ2eGY4MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iicDrNGWxHmDrIni6j/giphy.gif");
+    background-size: cover;
+    background-repeat: no-repeat;
+      margin-bottom: 30px;
+     height:90vh;
+}
+.card{
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     flex-direction: column;
+     height: 100vh;
+}
+.heading{
+     display: flex;
+     align-items: center;
+     justify-content: center; 
+     padding-top: 40px;
+     font-weight: 700;
+     font-size: 25px;
+     text-shadow: 0px 0px 8px black;
+}
+.btn{
+    border-radius: 4px;
+    border:1px solid black;
+    padding:6px 12px;
+    font-weight: 400;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: silver;
+    font-family: inherit;
+    color:black;
+}
+.ctn {
+  border-bottom: 4px solid white;
+}
+#main-logo{
+    width:150px;
+}
+#terms{
+    text-align: center;
+    font-size: 25px;
+    font-weight: 800;
+}
